@@ -1,4 +1,4 @@
-With the newest release of the API, you can now authenticate using 'OpenId' and 'OAuth2' method (opposed to just the 'OAuth2' alone method). This page goes over the new [Hybrid Authentication](http://alpha.sparkplatform.com/docs/authentication/openid_oauth2_authentication):
+With the newest release of the API, you can now authenticate using 'OpenId' and 'OAuth2' method (opposed to just the 'OAuth2' alone method). This page goes over the new [Hybrid Authentication](http://sparkplatform.com/docs/authentication/openid_oauth2_authentication):
 
 ## Example
     # initialize the gem with your key/secret.

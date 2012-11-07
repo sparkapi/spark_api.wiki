@@ -37,8 +37,7 @@ One authentication method provided by the client is the vanilla 'OAuth2' approac
     #SparkApi.client.session = SparkApi::Authentication::OAuthSession.new "access_token"=> "ACCESS_TOKEN", 
     #                           "refresh_token" => "REFRESH_TOKEN", "expires_in" => 86400
 
-    # Grab your listings!
-    my_listings = SparkApi::Models::Listing.my()
+    SparkApi.client.get "/system"
 
 Also checkout the example script at "script/oauth2_example.rb".
 

@@ -14,11 +14,7 @@ One of the options to authenticate with is using 'Spark Authentication' method. 
         config.api_secret = 'my_spark_api_secret'
     end
 
-    # mixin the models so you can use them without prefix
-    include SparkApi::Models
-
-    # Grab your listings!
-    my_listings = Listing.my()
+    SparkApi.client.get "/system"
 
 
 # Spark Platform Documentation

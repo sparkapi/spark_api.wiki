@@ -37,8 +37,8 @@ With the newest release of the API, you can now authenticate using 'OpenId' and 
     # SparkApi.client.session = SparkApi::Authentication::OAuthSession.new "access_token"=> "ACCESS_TOKEN", 
     #                            "refresh_token" => "REFRESH_TOKEN", "expires_in" => 86400
 
-    # Grab your listings!
-    my_listings = SparkApi::Models::Listing.my()
+    SparkApi.client.get "/system"
+
 
 Also checkout the example script at "script/combined_flow_example.rb".
 

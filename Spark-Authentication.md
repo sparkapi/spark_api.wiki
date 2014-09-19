@@ -2,7 +2,7 @@ One of the options to authenticate with is using 'Spark Authentication' method. 
 
 # Example
     # initialize the gem with your key/secret
-    # api_key and _api_secret are the only required settings
+    # api_key and api_secret are the only required settings
     # other options and their defaults:
     #  - endpoint:   'https://api.sparkapi.com'
     #  - version:    'v1'

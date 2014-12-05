@@ -10,9 +10,9 @@ development:
 
 ### Using the Configuration File
 The configuration directory defaults to `'config/spark_api'`.
-If you are working in rails SparkApi will assume that the project path will start at Rails.root. Otherwise it will be best to define the path to your project(path_prefix)
+If you are working in rails SparkApi will assume that the project path will start at Rails.root. Otherwise it will be best to define the full config_path.
 
-If you need your configuration path to be different than `'config/spark_api'` you will want to specify the config_path.
+Also you need your configuration path to be different than `Rails.root+'/config/spark_api'` you will want to specify the full config_path.
 
 ```ruby
 require 'spark_api'
@@ -24,11 +24,8 @@ ENV["SPARK_API_ENV"] = 'development' #this will force the use 'development' valu
 module SparkApi
   module Configuration
     class YamlConfig
-      def self.path_prefix
-        '/path/to/my/project' #defaults to Rails.root in rails project
-      end
       def self.config_path
-        'config/my_custom_config_folder' #defaults to 'config/spark_api'
+        '/path/to/my/project/config/my_custom_config_folder' #defaults to 'config/spark_api'
       end
     end
   end

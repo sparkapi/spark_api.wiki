@@ -1,3 +1,5 @@
+This authentication method has been deprecated in favor of [access (bearer) token authentication](https://github.com/sparkapi/spark_api/wiki/Access-Token-Authentication).
+
 One of the options to authenticate with is using 'Spark Authentication' method.  This method will NOT work for an OAuth2 client id and secret. Refer to the OAuth2 authentication options for how to use those credentials. This page goes over the [Spark Authentication](http://sparkplatform.com/docs/authentication/spark_api_authentication):
 
 # Example
